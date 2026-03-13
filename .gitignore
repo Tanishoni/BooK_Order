@@ -1,0 +1,9 @@
+.HotelReservationSystem
+*.class
+.DBConnection
+*.log
+*.jar
+
+
+# MySQL driver (too large for GitHub)
+lib/
